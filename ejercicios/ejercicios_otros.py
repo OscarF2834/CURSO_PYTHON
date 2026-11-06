@@ -72,4 +72,5 @@ encontrado = False
 for producto in productos:
     if(producto_encontrar == producto):
         encontrado = True
+        break
 print(f"El producto ha sido encontrado?: {encontrado}")

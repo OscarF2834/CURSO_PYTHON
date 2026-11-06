@@ -30,10 +30,11 @@ for i in range(len(lista_notas)):
     elif(lista_notas[i] > menor):
         menor = lista_notas[i]
     
+
 promedio = total_notas / len(lista_notas)
 
 print(f"El promedio de las notas es de: {promedio}")
 print(f"La nota mas alta de la lista es de: {mayor}")
 print(f"La nota mas baja de la lista es de: {menor}")
 print(f"El estudiante ha aprobado una cantidad de: {notas_aprobadas} notas")
-print(f"El estudiante ha reprobado una cantidad de: {notas_reprobadas} notas")
+print(f"El estudiante ha reprobado una cantidad de: {notas_reprobadas} notas") 
